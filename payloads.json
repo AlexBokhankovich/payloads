@@ -1,0 +1,44 @@
+{
+  "name": "PS5 14.xx payloads (custom)",
+  "payloads": [
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k (Pharaoh2k)",
+      "filename": "kstuff-ng-p2k.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.1/kstuff-ng-p2k-1.06.1.elf",
+      "version": "v1.06-p2k.1",
+      "last_update": "2026-12-27",
+      "description": "Унифицированная сборка kstuff-ng для прошивок 1.00–14.42 с оптимизациями и исправлениями Pharaoh2k. Патч ядра для запуска FPKG/FSELF.",
+      "category": "Kernel",
+      "checksum": "1f534836ca24a13cd904f239e2c197313e72277a782441e849c74e952f722b76",
+      "author": "Pharaoh2k",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k"
+    },
+    {
+      "id": "kstuff-ng-echostretch",
+      "name": "kstuff-ng 14.xx (EchoStretch)",
+      "filename": "kstuff-ng-echostretch.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "version": "v1.06",
+      "last_update": "2026-12-26",
+      "description": "kstuff-ng (EchoStretch), сборка для прошивок 14.00–14.42 (kstuff-14xx.elf). Патч ядра для запуска FPKG/FSELF.",
+      "category": "Kernel",
+      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "id": "elnino-autoloader-eymenhuda",
+      "name": "ElNino Autoloader (eymenhuda)",
+      "filename": "elnino-autoloader-eymenhuda.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf",
+      "version": "elnino-v1.0.6",
+      "last_update": "2026-12-26",
+      "description": "Офлайн-установщик ElNino WebKit autoloader для прошивок 14.00–14.42. Кэширует ElNino-страницу, добавляет приложение на домашний экран и устанавливает автозагрузчик в /data/elnino_autoloader/autoload.elf.",
+      "category": "Loaders",
+      "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7",
+      "author": "eymenhuda",
+      "source": "https://github.com/eymenhuda/elnino-autoloader"
+    }
+  ]
+}
